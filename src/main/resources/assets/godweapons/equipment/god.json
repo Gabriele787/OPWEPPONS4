@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "godweapons:god"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "godweapons:god"
+   }
+  ]
+ }
+}

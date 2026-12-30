@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "de.godweapons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerLevelMixin",
+    "EntityMixin",
+    "PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "MinecraftGlowMixin",
+    "OutlineColorMixin"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "godweapons",
+  "version": "${version}",
+  "name": "God Weapons",
+  "description": "Four divine weapons in black and gold.",
+  "environment": "*",
+  "icon": "assets/godweapons/icon.png",
+  "entrypoints": {
+    "main": ["de.godweapons.GodWeapons"],
+    "client": ["de.godweapons.client.GodWeaponsClient"]
+  },
+  "mixins": ["godweapons.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

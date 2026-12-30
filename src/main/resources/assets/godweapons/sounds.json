@@ -1,0 +1,72 @@
+{
+ "time_freeze": {
+  "sounds": [
+   "godweapons:time_freeze"
+  ]
+ },
+ "gravity_crush": {
+  "sounds": [
+   "godweapons:gravity_crush"
+  ]
+ },
+ "skyfall": {
+  "sounds": [
+   "godweapons:skyfall"
+  ]
+ },
+ "meteor_strike": {
+  "sounds": [
+   "godweapons:meteor_strike"
+  ]
+ },
+ "lightning_spear": {
+  "sounds": [
+   "godweapons:lightning_spear"
+  ]
+ },
+ "life_steal": {
+  "sounds": [
+   "godweapons:life_steal"
+  ]
+ },
+ "berserker": {
+  "sounds": [
+   "godweapons:berserker"
+  ]
+ },
+ "shock_absorb": {
+  "sounds": [
+   "godweapons:shock_absorb"
+  ]
+ },
+ "wind_ward": {
+  "sounds": [
+   "godweapons:wind_ward"
+  ]
+ },
+ "ready": {
+  "sounds": [
+   "godweapons:ready"
+  ]
+ },
+ "sonic_boom": {
+  "sounds": [
+   "godweapons:sonic_boom"
+  ]
+ },
+ "shockwave": {
+  "sounds": [
+   "godweapons:shockwave"
+  ]
+ },
+ "double_jump": {
+  "sounds": [
+   "godweapons:double_jump"
+  ]
+ },
+ "totem": {
+  "sounds": [
+   "godweapons:totem"
+  ]
+ }
+}
